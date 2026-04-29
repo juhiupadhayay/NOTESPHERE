@@ -1,0 +1,83 @@
+/* ===== GOOGLE FONT (optional but recommended) ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== NAVBAR CONTAINER ===== */
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* ===== LEFT SIDE (LOGO + TAGLINE) ===== */
+.nav-left{
+    display: flex;
+    flex-direction: column;
+}
+
+.logo{
+    font-size: 22px;
+    font-weight: 700;
+    color: #2b2b2b;
+}
+
+.tagline{
+    font-size: 13px;
+    color: #555;
+    opacity: 0.75;
+}
+
+/* ===== RIGHT SIDE BUTTONS ===== */
+.nav-right{
+    display: flex;
+    gap: 15px;
+}
+
+/* ===== NAV BUTTON BASE ===== */
+.nav-btn{
+    padding: 10px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+
+    background: rgba(255,255,255,0.55);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+
+    transition: all 0.3s ease;
+}
+
+/* ===== HOVER EFFECT ===== */
+.nav-btn:hover{
+    transform: translateY(-2px);
+    background: rgba(255,255,255,0.85);
+}
+
+/* ===== UPLOAD BUTTON (PRIMARY CTA) ===== */
+.upload-btn{
+    background: linear-gradient(135deg, #ffd6a5, #ffb4d9);
+    color: #000;
+}
+
+/* ===== ACTIVE PAGE HIGHLIGHT (OPTIONAL) ===== */
+.nav-btn.active{
+    background: linear-gradient(135deg, #cdb4ff, #ffc8dd);
+    color: #000;
+}
